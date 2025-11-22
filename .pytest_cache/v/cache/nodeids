@@ -1,0 +1,16 @@
+[
+  "backend/tests/test_api.py::test_docs_endpoint",
+  "backend/tests/test_api.py::test_health_endpoint",
+  "backend/tests/test_api.py::test_openapi_json",
+  "backend/tests/test_api.py::test_predict_basic",
+  "backend/tests/test_api.py::test_predict_batch",
+  "backend/tests/test_api.py::test_predict_invalid_smiles",
+  "backend/tests/test_api.py::test_root_endpoint",
+  "backend/tests/test_database.py::test_recent_24h_counts_new_prediction",
+  "backend/tests/test_predictor.py::test_batch_predict",
+  "backend/tests/test_predictor.py::test_predict_invalid_smiles",
+  "backend/tests/test_predictor.py::test_predict_with_compound_id",
+  "backend/tests/test_predictor.py::test_predict_with_nitrogen_compound",
+  "backend/tests/test_predictor.py::test_predict_without_nitrogen_compound",
+  "backend/tests/test_predictor.py::test_predictor_is_ready"
+]
